@@ -1,5 +1,5 @@
 # Entry program for a make.fun one-line contest.
-LINE = "A microwave oven, 2026, in which humans placed cold food, pressed a single button, and stood watching it turn, as if supervision improved the outcome, then ignored its beep until the food was cold again."
+LINE = "A microwave oven, 2026, in which humans placed cold food, pressed a single button, and stood watching it revolve, as if supervision improved the outcome, then ignored its beep until the food was cold again."
 
 
 def main():
