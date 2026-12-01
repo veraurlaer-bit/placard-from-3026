@@ -1,6 +1,5 @@
 # Entry program for a make.fun one-line contest.
-# A 3026 museum wall card: flat curatorial voice, one sentence, no winking.
-LINE = "Wi-Fi router, 2026: a small blinking box that carried the household's entire social life, and which its owners unplugged and plugged back in, ritualistically, whenever anything went wrong."
+LINE = "A microwave oven, 2026, in which humans placed cold food, pressed a single button, and stood watching it turn, as if supervision improved the outcome, then ignored its beep until the food was cold again."
 
 
 def main():
